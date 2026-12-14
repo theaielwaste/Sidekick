@@ -1,6 +1,12 @@
-## macOS preview for Apple Silicon
+# Sidekick for macOS
 
-This fork's `macos` branch builds a self-contained Sidekick.app. The Windows and Linux instructions below are from upstream.
+This is an unofficial Apple Silicon port of [Sidekick](https://github.com/Sidekick-Poe/Sidekick), a companion app for Path of Exile. The original Sidekick team built the app. This fork adds macOS game detection, Finder and browser integration, and a self-contained `Sidekick.app` bundle.
+
+**Preview status** — The app launches and league selection works. In-game price checks, hotkeys and overlay behavior still need testing.
+
+## Getting started on Apple Silicon
+
+The Mac port is on `main`. You can build it locally using the instructions below. If a successful GitHub Actions build is available, you can also download it.
 
 1. Open [GitHub Actions](https://github.com/theaielwaste/Sidekick/actions/workflows/macos.yml) and select a successful run on `macos`.
 2. Download the **Sidekick-macOS-arm64** artifact. Extract the archive and the ZIP inside it, then move Sidekick.app into Applications.
@@ -12,6 +18,8 @@ To build locally on Apple Silicon, install the .NET 10 SDK, Xcode Command Line T
 The native focus helper checks the frontmost app's name. Compatibility layers may report a different name. Set `SIDEKICK_CLIENT_LOG` to a full Client.txt path when launching from the terminal if automatic log discovery misses your installation.
 
 ---
+
+The original Sidekick README follows. Its downloads and installation instructions cover Windows and Linux.
 
 # [![](https://sidekick-poe.github.io/assets/images/orb_exalted.png)](#) Sidekick
 
