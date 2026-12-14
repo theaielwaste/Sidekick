@@ -11,13 +11,18 @@
     </LeftContent>
     <ChildContent>
         <AppContainer Class="flex flex-col gap-3">
+            @if (OperatingSystem.IsMacOS())
+            {
+                <MacSupport/>
+            }
             <Version/>
             <Data/>
             <Websites/>
             <Community/>
-            <div class="flex items-center">
+            @if (!OperatingSystem.IsMacOS())
+            {
                 <AppBuyMeACoffeeButton/>
-            </div>
+            }
         </AppContainer>
     </ChildContent>
 </LayoutMenu>
