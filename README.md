@@ -1,3 +1,18 @@
+## macOS preview for Apple Silicon
+
+This fork's `macos` branch builds a self-contained Sidekick.app. The Windows and Linux instructions below are from upstream.
+
+1. Open [GitHub Actions](https://github.com/theaielwaste/Sidekick/actions/workflows/macos.yml) and select a successful run on `macos`.
+2. Download the **Sidekick-macOS-arm64** artifact. Extract the archive and the ZIP inside it, then move Sidekick.app into Applications.
+3. Launch Sidekick and choose your language and league. The preview uses an ad hoc signature and has no Apple notarization. macOS may block a downloaded copy.
+4. Try the game in windowed mode first. Global shortcuts may require Accessibility or Input Monitoring permission. Game focus, shortcuts, clipboard actions and fullscreen overlay behavior still need in-game testing.
+
+To build locally on Apple Silicon, install the .NET 10 SDK, Xcode Command Line Tools and the Node.js version in `.node-version`. Run `bash scripts/mac-app.sh` from the repository root with a fresh output directory. The optional first argument is the output .app path. Run `dotnet test tests/Sidekick.Common.Platform.Tests` for platform tests.
+
+The native focus helper checks the frontmost app's name. Compatibility layers may report a different name. Set `SIDEKICK_CLIENT_LOG` to a full Client.txt path when launching from the terminal if automatic log discovery misses your installation.
+
+---
+
 # [![](https://sidekick-poe.github.io/assets/images/orb_exalted.png)](#) Sidekick
 
 [![](https://img.shields.io/github/v/release/Sidekick-Poe/Sidekick?style=flat-square)](https://github.com/Sidekick-Poe/Sidekick/releases/latest) [![Download Statistics](https://img.shields.io/github/downloads/Sidekick-Poe/Sidekick/latest/total?style=flat-square&color=15803d)](https://tooomm.github.io/github-release-stats/?username=Sidekick-Poe&repository=Sidekick) [![Download Statistics](https://img.shields.io/github/downloads/Sidekick-Poe/Sidekick/total?style=flat-square&color=22c55e)](https://tooomm.github.io/github-release-stats/?username=Sidekick-Poe&repository=Sidekick) [![](https://img.shields.io/discord/664252463188279300?color=%23738AD6&label=Discord&style=flat-square)](https://discord.gg/R9HyCpV)
