@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v6
@@ -19,6 +19,12 @@ jobs:
           node-version-file: .node-version
       - run: dotnet test tests/Sidekick.Common.Platform.Tests
       - run: bash scripts/mac-app.sh
+      - name: Verify Apple Silicon package
+        run: |
+          plutil -lint Sidekick.app/Contents/Info.plist
+          lipo -verify_arch arm64 Sidekick.app/Contents/MacOS/Sidekick
+          lipo -verify_arch arm64 Sidekick.app/Contents/Resources/runtime/Sidekick
+          lipo -verify_arch arm64 Sidekick.app/Contents/Resources/runtime/libSidekickFocus.dylib
       - run: ditto -c -k --keepParent Sidekick.app Sidekick-macOS-arm64.zip
       - uses: actions/upload-artifact@v6
         with:
