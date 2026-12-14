@@ -69,6 +69,12 @@ else
 
     protected override async Task OnInitializedAsync()
     {
+        if (OperatingSystem.IsMacOS())
+        {
+            NavigationManager.NavigateTo(IsInitialization ? "/setup" : "/help/about");
+            return;
+        }
+
         _ = Check();
         await base.OnInitializedAsync();
 
