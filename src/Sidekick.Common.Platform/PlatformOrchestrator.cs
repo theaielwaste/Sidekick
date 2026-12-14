@@ -120,6 +120,10 @@ public static class PlatformOrchestrator
             services.TryAddSingleton<LinuxProcessProvider>(serviceProvider =>
                 (LinuxProcessProvider)serviceProvider.GetRequiredService<IProcessProvider>());
         }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.AddSidekickInitializableService<IProcessProvider, Mac.MacProcessProvider>();
+        }
     }
 
     private static void RegisterHotkeyBlocker(IServiceCollection services)
@@ -133,6 +137,10 @@ public static class PlatformOrchestrator
         {
             services.AddSidekickInitializableService<IHotkeyBlocker, Windows.WindowsHotkeyBlocker>();
         }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.AddSidekickInitializableService<IHotkeyBlocker, Mac.MacHotkeyBlocker>();
+        }
     }
 
     private static void RegisterBrowserProvider(IServiceCollection services)
@@ -144,6 +152,10 @@ public static class PlatformOrchestrator
         else if (OperatingSystem.IsLinux())
         {
             services.TryAddSingleton<IBrowserProvider, LinuxBrowserProvider>();
+        }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IBrowserProvider, Mac.MacBrowserProvider>();
         }
     }
 
@@ -157,6 +169,10 @@ public static class PlatformOrchestrator
         {
             services.TryAddSingleton<IFolderProvider, LinuxFolderProvider>();
         }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IFolderProvider, Mac.MacFolderProvider>();
+        }
     }
 
     private static void RegisterOverlayProvider(IServiceCollection services)
@@ -168,6 +184,10 @@ public static class PlatformOrchestrator
         else if (OperatingSystem.IsLinux())
         {
             services.TryAddSingleton<IOverlayProvider, LinuxOverlayProvider>();
+        }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IOverlayProvider, Mac.MacOverlayProvider>();
         }
     }
 

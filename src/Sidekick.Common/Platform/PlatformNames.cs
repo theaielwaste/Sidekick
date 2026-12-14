@@ -8,5 +8,7 @@ public static class PlatformNames
 {
     public const string Windows = "windows";
 
+    public const string Mac = "macos";
+
     public const string Linux = "linux";
 }
