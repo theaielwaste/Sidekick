@@ -1,0 +1,25 @@
+@using Sidekick.Common.Platform
+@using Sidekick.Common.Ui.Forms
+@using Sidekick.Common.Ui.Buttons
+@inject IBrowserProvider BrowserProvider
+
+<FormFieldset Legend="Support Sidekick">
+    <div class="flex flex-col items-start gap-1">
+        <ButtonLink OnClick="() => BrowserProvider.OpenUri(OriginalDevelopers)">Support Original Developers</ButtonLink>
+        <span class="text-sm text-stone-400">Donations go to the original Sidekick team on Buy Me a Coffee.</span>
+    </div>
+    <div class="flex flex-col items-start gap-2 border-t border-stone-800 pt-3">
+        <span class="text-sm text-stone-400">macOS port by theaielwaste</span>
+        @if (PortDonations is { } destination)
+        {
+            <ButtonLink OnClick="() => BrowserProvider.OpenUri(destination)">Support the macOS Port</ButtonLink>
+        }
+        <ButtonLink OnClick="() => BrowserProvider.OpenUri(Fork)">Star on GitHub</ButtonLink>
+    </div>
+</FormFieldset>
+
+@code {
+    private static readonly Uri OriginalDevelopers = new("https://buymeacoffee.com/sidekickpoe");
+    private static readonly Uri Fork = new("https://github.com/theaielwaste/Sidekick/tree/macos");
+    private static Uri? PortDonations => null;
+}

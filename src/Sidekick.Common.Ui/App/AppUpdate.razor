@@ -24,7 +24,11 @@
     /// <inheritdoc/>
     protected override async Task OnInitializedAsync()
     {
-        Release = await GitHubClient.GetLatestRelease();
+        // Upstream releases do not include this standalone macOS preview.
+        if (!OperatingSystem.IsMacOS())
+        {
+            Release = await GitHubClient.GetLatestRelease();
+        }
 
         await base.OnInitializedAsync();
     }

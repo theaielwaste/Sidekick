@@ -25,7 +25,18 @@
             <LayoutDivider/>
 
             <div class="py-4 flex justify-center items-center">
-                <AppBuyMeACoffeeSmallButton/>
+                @if (OperatingSystem.IsMacOS())
+                {
+                    <button type="button" @onclick='() => NavigationManager.NavigateTo("/help/about")'
+                            class="flex flex-col items-center gap-1 text-sm cursor-pointer hover:text-violet-400">
+                        <img src="@Assets["_content/Sidekick.Common.Ui/images/app/bmc-logo.svg"]" alt="" class="w-7"/>
+                        Support
+                    </button>
+                }
+                else
+                {
+                    <AppBuyMeACoffeeSmallButton/>
+                }
             </div>
         </div>
     </div>

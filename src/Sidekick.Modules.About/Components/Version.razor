@@ -6,9 +6,16 @@
 @using Sidekick.Modules.About.Localization
 
 <FormFieldset Legend="@($"Sidekick - {Title}")">
-    <div class="flex">
-        <ButtonPrimary OnClick="Check">@Resources.Check_For_Updates</ButtonPrimary>
-    </div>
+    @if (OperatingSystem.IsMacOS())
+    {
+        <span>macOS Preview 3 · Apple Silicon</span>
+    }
+    else
+    {
+        <div class="flex">
+            <ButtonPrimary OnClick="Check">@Resources.Check_For_Updates</ButtonPrimary>
+        </div>
+    }
 </FormFieldset>
 
 @inject IStringLocalizer<AboutResources> Resources
