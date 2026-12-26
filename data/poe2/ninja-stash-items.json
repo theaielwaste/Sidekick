@@ -55,6 +55,7 @@
     "variant": "Normal"
   },
   {
+    "active": true,
     "detailsId": "breach-tablet-breach-tablet-rare",
     "type": "PrecursorTablets",
     "url": "precursor-tablets",
@@ -87,6 +88,7 @@
     "variant": "Normal"
   },
   {
+    "active": true,
     "detailsId": "delirium-tablet-delirium-tablet-rare",
     "type": "PrecursorTablets",
     "url": "precursor-tablets",
@@ -119,6 +121,7 @@
     "variant": "Normal"
   },
   {
+    "active": true,
     "detailsId": "expedition-tablet-expedition-tablet-rare",
     "type": "PrecursorTablets",
     "url": "precursor-tablets",
@@ -173,6 +176,7 @@
     "variant": "Magic"
   },
   {
+    "active": true,
     "detailsId": "overseer-tablet-overseer-tablet-rare",
     "type": "PrecursorTablets",
     "url": "precursor-tablets",
@@ -205,6 +209,7 @@
     "variant": "Normal"
   },
   {
+    "active": true,
     "detailsId": "ritual-tablet-ritual-tablet-rare",
     "type": "PrecursorTablets",
     "url": "precursor-tablets",
@@ -237,6 +242,7 @@
     "variant": "Normal"
   },
   {
+    "active": true,
     "detailsId": "temple-tablet-temple-tablet-rare",
     "type": "PrecursorTablets",
     "url": "precursor-tablets",
@@ -275,6 +281,16 @@
     "baseType": "Solar Amulet",
     "corrupted": false,
     "itemLevel": 30
+  },
+  {
+    "active": true,
+    "detailsId": "belmunds-bandolier-loaded-belt",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Belmund\u0027s Bandolier",
+    "baseType": "Loaded Belt",
+    "corrupted": false,
+    "itemLevel": 65
   },
   {
     "active": true,
@@ -367,6 +383,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "bursting-decay-unset-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -416,6 +433,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "choir-of-the-storm-jade-amulet",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -445,6 +463,7 @@
     "itemLevel": 8
   },
   {
+    "active": true,
     "detailsId": "darkness-enthroned-fine-belt",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -485,6 +504,16 @@
   },
   {
     "active": true,
+    "detailsId": "dreadroar-bloodstone-amulet",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Dreadroar",
+    "baseType": "Bloodstone Amulet",
+    "corrupted": false,
+    "itemLevel": 42
+  },
+  {
+    "active": true,
     "detailsId": "dream-fragments-sapphire-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -494,6 +523,7 @@
     "itemLevel": 12
   },
   {
+    "active": true,
     "detailsId": "eshteras-path-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -503,6 +533,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "eventide-petals-runemastered-veridical-chain",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -512,6 +543,7 @@
     "itemLevel": 58
   },
   {
+    "active": true,
     "detailsId": "eventide-petals-veridical-chain",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -539,6 +571,16 @@
     "baseType": "Gold Amulet",
     "corrupted": false,
     "itemLevel": 35
+  },
+  {
+    "active": true,
+    "detailsId": "fellflight-stellar-amulet",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Fellflight",
+    "baseType": "Stellar Amulet",
+    "corrupted": false,
+    "itemLevel": 42
   },
   {
     "active": true,
@@ -591,6 +633,7 @@
     "itemLevel": 24
   },
   {
+    "active": true,
     "detailsId": "grip-of-kulemak-abyssal-signet",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -631,6 +674,16 @@
   },
   {
     "active": true,
+    "detailsId": "hinekoras-will-stellar-amulet",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Hinekora\u0027s Will",
+    "baseType": "Stellar Amulet",
+    "corrupted": false,
+    "itemLevel": 44
+  },
+  {
+    "active": true,
     "detailsId": "icefang-orbit-iron-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -660,6 +713,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "immaculate-adherence-solar-amulet",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -669,6 +723,7 @@
     "itemLevel": 30
   },
   {
+    "active": true,
     "detailsId": "ingenuity-utility-belt",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -778,6 +833,16 @@
   },
   {
     "active": true,
+    "detailsId": "nighthowl-lunar-amulet",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Nighthowl",
+    "baseType": "Lunar Amulet",
+    "corrupted": false,
+    "itemLevel": 42
+  },
+  {
+    "active": true,
     "detailsId": "original-sin-amethyst-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -818,6 +883,16 @@
   },
   {
     "active": true,
+    "detailsId": "reins-of-the-lord-scarlet-pendant",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Reins of the Lord",
+    "baseType": "Scarlet Pendant",
+    "corrupted": false,
+    "itemLevel": 60
+  },
+  {
+    "active": true,
     "detailsId": "revered-resin-amber-amulet",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -847,6 +922,7 @@
     "itemLevel": 31
   },
   {
+    "active": true,
     "detailsId": "safrins-resolve-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -907,6 +983,16 @@
   },
   {
     "active": true,
+    "detailsId": "solerais-radiance-plate-belt",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Solerai\u0027s Radiance",
+    "baseType": "Plate Belt",
+    "corrupted": false,
+    "itemLevel": 45
+  },
+  {
+    "active": true,
     "detailsId": "soul-tether-long-belt",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -926,6 +1012,7 @@
     "itemLevel": 8
   },
   {
+    "active": true,
     "detailsId": "strugglescream-stellar-amulet",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -975,6 +1062,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "the-gnashing-sash-wide-belt",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -984,6 +1072,7 @@
     "itemLevel": 60
   },
   {
+    "active": true,
     "detailsId": "the-pandemonius-lapis-amulet",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -993,6 +1082,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "the-taming-prismatic-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -1041,6 +1131,7 @@
     "itemLevel": 25
   },
   {
+    "active": true,
     "detailsId": "veilpiercer-amethyst-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -1081,6 +1172,16 @@
   },
   {
     "active": true,
+    "detailsId": "vile-communion-lapis-amulet",
+    "type": "UniqueAccessories",
+    "url": "unique-accessories",
+    "name": "Vile Communion",
+    "baseType": "Lapis Amulet",
+    "corrupted": false,
+    "itemLevel": 53
+  },
+  {
+    "active": true,
     "detailsId": "waistgate-heavy-belt",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -1090,6 +1191,7 @@
     "itemLevel": 50
   },
   {
+    "active": true,
     "detailsId": "waistgate-runemastered-heavy-belt",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -1109,6 +1211,7 @@
     "itemLevel": 32
   },
   {
+    "active": true,
     "detailsId": "xophs-blood-amber-amulet",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -1128,6 +1231,7 @@
     "itemLevel": 18
   },
   {
+    "active": true,
     "detailsId": "zaidas-longevity-ring",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -1137,6 +1241,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "zerphis-genesis-heavy-belt",
     "type": "UniqueAccessories",
     "url": "unique-accessories",
@@ -1146,6 +1251,7 @@
     "itemLevel": 56
   },
   {
+    "active": true,
     "detailsId": "ab-aeterno-grand-cuisses",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1153,6 +1259,26 @@
     "baseType": "Grand Cuisses",
     "corrupted": false,
     "itemLevel": 65
+  },
+  {
+    "active": true,
+    "detailsId": "abyssus-goliath-greathelm",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Abyssus",
+    "baseType": "Goliath Greathelm",
+    "corrupted": false,
+    "itemLevel": 58
+  },
+  {
+    "active": true,
+    "detailsId": "aegis-aurora-deified-crest-shield",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Aegis Aurora",
+    "baseType": "Deified Crest Shield",
+    "corrupted": false,
+    "itemLevel": 61
   },
   {
     "detailsId": "aerisvanes-wings-burnished-gauntlets",
@@ -1183,6 +1309,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "alkem-eira-runemastered-blazon-crest-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1220,6 +1347,17 @@
     "itemLevel": 65
   },
   {
+    "active": true,
+    "detailsId": "alphas-howl-runemastered-plumed-cap",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Alpha\u0027s Howl",
+    "baseType": "Runemastered Plumed Cap",
+    "corrupted": false,
+    "itemLevel": 65
+  },
+  {
+    "active": true,
     "detailsId": "apeps-supremacy-runemastered-voodoo-focus",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1249,6 +1387,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "apron-of-emiran-runemastered-hermit-garb",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1268,6 +1407,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "arvils-wheel-runemastered-hardwood-targe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1287,6 +1427,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "ashrend-runemastered-pathfinder-coat",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1306,6 +1447,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "assailum-closed-helm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1315,6 +1457,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "atsaks-sight-runemastered-veiled-mask",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1364,6 +1507,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "atziris-disdain-runemastered-gold-circlet",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1373,6 +1517,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "atziris-splendour-runemastered-sacrificial-regalia",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1382,6 +1527,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "atziris-splendour-sacrificial-regalia",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1401,6 +1547,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "atziris-step-runemastered-cinched-boots",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1420,11 +1567,22 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "aurseize-runemastered-layered-gauntlets",
     "type": "UniqueArmours",
     "url": "unique-armours",
     "name": "Aurseize",
     "baseType": "Runemastered Layered Gauntlets",
+    "corrupted": false,
+    "itemLevel": 38
+  },
+  {
+    "active": true,
+    "detailsId": "beetlebite-runemastered-threaded-shoes",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Beetlebite",
+    "baseType": "Runemastered Threaded Shoes",
     "corrupted": false,
     "itemLevel": 38
   },
@@ -1477,6 +1635,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "beyond-reach-visceral-quiver",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1486,6 +1645,7 @@
     "itemLevel": 64
   },
   {
+    "active": true,
     "detailsId": "birth-of-fury-runemastered-stone-greaves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1525,6 +1685,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "black-sun-crest-runemastered-wrapped-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1534,6 +1695,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "black-sun-crest-wrapped-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1553,6 +1715,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "blackbraid-runeforged-fur-plate",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1582,6 +1745,7 @@
     "itemLevel": 51
   },
   {
+    "active": true,
     "detailsId": "blood-price-runemastered-fierce-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1620,6 +1784,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "blueflame-bracers-runemastered-goldcast-cuffs",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1639,6 +1804,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "bones-of-ullr-runemastered-lattice-sandals",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1648,6 +1814,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "bramblejack-runemastered-rusted-cuirass",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1677,6 +1844,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "briarpatch-runemastered-laced-boots",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1696,6 +1864,7 @@
     "itemLevel": 22
   },
   {
+    "active": true,
     "detailsId": "briskwrap-runemastered-rhoahide-coat",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1715,6 +1884,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "bristleboar-runemastered-leather-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1734,6 +1904,7 @@
     "itemLevel": 10
   },
   {
+    "active": true,
     "detailsId": "bronzebeard-runemastered-horned-crown",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1774,6 +1945,16 @@
   },
   {
     "active": true,
+    "detailsId": "caged-mammoth-titan-mitts",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Caged Mammoth",
+    "baseType": "Titan Mitts",
+    "corrupted": false,
+    "itemLevel": 54
+  },
+  {
+    "active": true,
     "detailsId": "calgyras-arc-ornate-buckler",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1783,6 +1964,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "calgyras-arc-runemastered-ornate-buckler",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1792,6 +1974,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "candlemaker-runemastered-sombre-gloves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1821,6 +2004,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "carrion-call-runemastered-engraved-focus",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1840,6 +2024,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "chernobogs-pillar-runemastered-blacksteel-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1859,6 +2044,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "cloak-of-defiance-runemastered-havoc-raiment",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1868,6 +2054,7 @@
     "itemLevel": 70
   },
   {
+    "active": true,
     "detailsId": "cloak-of-flame-runemastered-silk-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1897,6 +2084,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "coat-of-red-runemastered-chain-mail",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1906,6 +2094,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "constricting-command-runemastered-viper-cap",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1935,6 +2124,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "cornathaum-runemastered-heavy-crown",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1944,6 +2134,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "corona-of-the-red-sun-runemastered-warrior-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -1993,6 +2184,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "cospris-will-runemastered-assassin-garb",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2012,6 +2204,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "couture-of-crimson-runemastered-gilded-vestments",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2031,6 +2224,7 @@
     "itemLevel": 28
   },
   {
+    "active": true,
     "detailsId": "crest-of-ardura-runemastered-jingling-crest-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2040,6 +2234,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "crown-of-eyes-runemastered-vermeil-circlet",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2069,6 +2264,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "crown-of-the-pale-king-runemastered-cultist-crown",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2088,6 +2284,7 @@
     "itemLevel": 5
   },
   {
+    "active": true,
     "detailsId": "crown-of-the-victor-runemastered-iron-crown",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2097,6 +2294,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "crown-of-thorns-runemastered-twig-circlet",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2117,6 +2315,16 @@
   },
   {
     "active": true,
+    "detailsId": "daressos-defiance-gladiator-armour",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Daresso\u0027s Defiance",
+    "baseType": "Gladiator Armour",
+    "corrupted": false,
+    "itemLevel": 58
+  },
+  {
+    "active": true,
     "detailsId": "darkray-vectors-braced-sabatons",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2126,6 +2334,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "darkray-vectors-runemastered-braced-sabatons",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2155,6 +2364,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "deathblow-runemastered-doubled-gauntlets",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2164,6 +2374,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "deathrattle-runemastered-twig-focus",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2193,6 +2404,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "decree-of-acuity-runemastered-ancient-visor",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2212,6 +2424,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "decree-of-flight-runemastered-ancient-leggings",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2250,6 +2463,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "deidbell-runemastered-elite-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2269,6 +2483,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "demon-stitcher-runemastered-intricate-gloves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2278,6 +2493,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "dionadair-runemastered-splintered-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2297,6 +2513,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "doedres-tenure-runemastered-stitched-gloves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2326,6 +2543,7 @@
     "itemLevel": 12
   },
   {
+    "active": true,
     "detailsId": "doomgate-runemastered-braced-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2335,6 +2553,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "doryanis-prototype-runemastered-scale-mail",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2364,6 +2583,7 @@
     "itemLevel": 27
   },
   {
+    "active": true,
     "detailsId": "dreadfist-runemastered-bolstered-mitts",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2371,6 +2591,16 @@
     "baseType": "Runemastered Bolstered Mitts",
     "corrupted": false,
     "itemLevel": 38
+  },
+  {
+    "active": true,
+    "detailsId": "dreamers-benediction-spiral-wraps",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Dreamer\u0027s Benediction",
+    "baseType": "Spiral Wraps",
+    "corrupted": false,
+    "itemLevel": 55
   },
   {
     "active": true,
@@ -2402,6 +2632,17 @@
     "itemLevel": 38
   },
   {
+    "active": true,
+    "detailsId": "duskblight-bold-sabatons",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Duskblight",
+    "baseType": "Bold Sabatons",
+    "corrupted": false,
+    "itemLevel": 61
+  },
+  {
+    "active": true,
     "detailsId": "dustbloom-runemastered-studded-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2431,6 +2672,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "edyrns-tusks-runemastered-iron-cuirass",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2469,6 +2711,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "elevore-runemastered-hunter-hood",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2478,6 +2721,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "empires-grasp-runemastered-titan-mitts",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2507,6 +2751,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "enfolding-dawn-runemastered-pilgrim-vestments",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2526,6 +2771,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "erians-cobble-runemastered-guarded-helm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2545,6 +2791,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "essentia-sanguis-runemastered-furtive-wraps",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2554,6 +2801,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "eyes-of-the-runefather-runemastered-venerable-defender",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2563,6 +2811,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "eyes-of-the-runefather-venerable-defender",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2572,6 +2821,7 @@
     "itemLevel": 62
   },
   {
+    "active": true,
     "detailsId": "ezomyte-peak-runemastered-soldier-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2591,6 +2841,7 @@
     "itemLevel": 12
   },
   {
+    "active": true,
     "detailsId": "facebreaker-runemastered-stocky-mitts",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2620,6 +2871,7 @@
     "itemLevel": 26
   },
   {
+    "active": true,
     "detailsId": "feathered-fortress-runemastered-crescent-targe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2627,6 +2879,16 @@
     "baseType": "Runemastered Crescent Targe",
     "corrupted": false,
     "itemLevel": 38
+  },
+  {
+    "active": true,
+    "detailsId": "fidelio-shaded-mask",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Fidelio",
+    "baseType": "Shaded Mask",
+    "corrupted": false,
+    "itemLevel": 54
   },
   {
     "active": true,
@@ -2639,6 +2901,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "forgotten-warden-runemastered-primal-markings",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2658,6 +2921,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "foxshade-runemastered-quilted-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2677,6 +2941,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "gamblesprint-runemastered-embossed-boots",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2696,6 +2961,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "ghostmarch-runemastered-threaded-shoes",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2715,6 +2981,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "ghostwrithe-runemastered-tattered-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2734,6 +3001,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "glimpse-of-chaos-runemastered-tribal-mask",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2743,6 +3011,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "glimpse-of-chaos-tribal-mask",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2762,6 +3031,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "gloamgown-runemastered-elementalist-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2771,6 +3041,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "gloomform-runemastered-waxed-jacket",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2800,6 +3071,7 @@
     "itemLevel": 10
   },
   {
+    "active": true,
     "detailsId": "goldrim-runemastered-felt-cap",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2819,6 +3091,7 @@
     "itemLevel": 5
   },
   {
+    "active": true,
     "detailsId": "gravebind-runemastered-rope-cuffs",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2828,6 +3101,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "greeds-embrace-runemastered-vaal-cuirass",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2857,6 +3131,7 @@
     "itemLevel": 5
   },
   {
+    "active": true,
     "detailsId": "greymake-runemastered-brimmed-helm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2876,6 +3151,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "grip-of-winter-runemastered-firm-bracers",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2885,6 +3161,17 @@
     "itemLevel": 38
   },
   {
+    "active": true,
+    "detailsId": "hand-of-wisdom-and-action-runemastered-spiral-wraps",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Hand of Wisdom and Action",
+    "baseType": "Runemastered Spiral Wraps",
+    "corrupted": false,
+    "itemLevel": 55
+  },
+  {
+    "active": true,
     "detailsId": "hand-of-wisdom-and-action-spiral-wraps",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2894,6 +3181,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "hateforge-moulded-mitts",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2912,6 +3200,7 @@
     "itemLevel": 60
   },
   {
+    "active": true,
     "detailsId": "heatshiver-runemastered-velvet-cap",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2929,6 +3218,16 @@
     "baseType": "Velvet Cap",
     "corrupted": false,
     "itemLevel": 52
+  },
+  {
+    "active": true,
+    "detailsId": "horns-of-brynden-runemastered-rusted-greathelm",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Horns of Brynden",
+    "baseType": "Runemastered Rusted Greathelm",
+    "corrupted": false,
+    "itemLevel": 38
   },
   {
     "active": true,
@@ -2959,6 +3258,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "horrors-flight-engraved-bracers",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2968,6 +3268,16 @@
     "itemLevel": 84
   },
   {
+    "active": true,
+    "detailsId": "hyrris-ire-adorned-coat",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Hyrri\u0027s Ire",
+    "baseType": "Adorned Coat",
+    "corrupted": false,
+    "itemLevel": 73
+  },
+  {
     "detailsId": "hyrris-ire-armoured-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -2975,6 +3285,16 @@
     "baseType": "Armoured Vest",
     "corrupted": false,
     "itemLevel": 73
+  },
+  {
+    "active": true,
+    "detailsId": "hyrris-ire-runemastered-adorned-coat",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Hyrri\u0027s Ire",
+    "baseType": "Runemastered Adorned Coat",
+    "corrupted": false,
+    "itemLevel": 80
   },
   {
     "detailsId": "hyrris-ire-runemastered-armoured-vest",
@@ -2996,6 +3316,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "icetomb-runemastered-mail-vestments",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3005,6 +3326,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "idle-hands-runemastered-sectioned-bracers",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3034,6 +3356,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "indigon-runemastered-magus-tiara",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3043,6 +3366,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "innsmouth-runemastered-shabby-hood",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3060,6 +3384,26 @@
     "baseType": "Shabby Hood",
     "corrupted": false,
     "itemLevel": 0
+  },
+  {
+    "active": true,
+    "detailsId": "irongrasp-knight-armour",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Irongrasp",
+    "baseType": "Knight Armour",
+    "corrupted": false,
+    "itemLevel": 45
+  },
+  {
+    "active": true,
+    "detailsId": "irongrasp-runemastered-knight-armour",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Irongrasp",
+    "baseType": "Runemastered Knight Armour",
+    "corrupted": false,
+    "itemLevel": 55
   },
   {
     "detailsId": "irongrasp-runemastered-vagabond-armour",
@@ -3080,6 +3424,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "ironride-runemastered-visored-helm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3109,6 +3454,7 @@
     "itemLevel": 6
   },
   {
+    "active": true,
     "detailsId": "jarngreipr-runemastered-ringmail-gauntlets",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3128,6 +3474,7 @@
     "itemLevel": 22
   },
   {
+    "active": true,
     "detailsId": "kaltenhalt-runemastered-ridged-buckler",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3147,6 +3494,7 @@
     "itemLevel": 68
   },
   {
+    "active": true,
     "detailsId": "kaoms-heart-runeforged-conqueror-plate",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3156,6 +3504,17 @@
     "itemLevel": 68
   },
   {
+    "active": true,
+    "detailsId": "kaoms-roots-monument-greaves",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Kaom\u0027s Roots",
+    "baseType": "Monument Greaves",
+    "corrupted": false,
+    "itemLevel": 54
+  },
+  {
+    "active": true,
     "detailsId": "keeper-of-the-arc-runemastered-spiritbone-crown",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3173,6 +3532,16 @@
     "baseType": "Spiritbone Crown",
     "corrupted": false,
     "itemLevel": 62
+  },
+  {
+    "active": true,
+    "detailsId": "killjoy-buckled-wraps",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Killjoy",
+    "baseType": "Buckled Wraps",
+    "corrupted": false,
+    "itemLevel": 45
   },
   {
     "detailsId": "killjoy-linen-wraps",
@@ -3221,6 +3590,7 @@
     "itemLevel": 26
   },
   {
+    "active": true,
     "detailsId": "kitokos-current-runemastered-jewelled-gloves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3240,6 +3610,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "leer-cast-runemastered-hooded-mask",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3259,6 +3630,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "legionstride-runemastered-rough-greaves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3278,6 +3650,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "leopolds-applause-runemastered-embroidered-gloves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3297,6 +3670,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "lightning-coil-runemastered-ancestral-mail",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3306,6 +3680,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "lochtonial-caress-runemastered-tempered-mitts",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3325,6 +3700,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "loreweave-ornate-ringmail",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3334,6 +3710,7 @@
     "itemLevel": 43
   },
   {
+    "active": true,
     "detailsId": "loreweave-runemastered-ornate-ringmail",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3343,6 +3720,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "luminous-pace-runemastered-straw-sandals",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3372,6 +3750,7 @@
     "itemLevel": 28
   },
   {
+    "active": true,
     "detailsId": "lycosidae-runemastered-rampart-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3401,6 +3780,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "maligaros-virtuosity-runemastered-fine-bracers",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3420,6 +3800,7 @@
     "itemLevel": 10
   },
   {
+    "active": true,
     "detailsId": "mask-of-the-sanguimancer-runemastered-face-mask",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3467,6 +3848,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "morior-invictus-grand-regalia",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3476,6 +3858,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "morior-invictus-runemastered-grand-regalia",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3505,6 +3888,7 @@
     "itemLevel": 56
   },
   {
+    "active": true,
     "detailsId": "myris-uxor-runemastered-covert-hood",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3524,6 +3908,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "necromantle-runemastered-bone-raiment",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3533,6 +3918,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "nightfall-glacial-fortress",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3561,6 +3947,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "nightscale-runemastered-pauascale-gloves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3580,6 +3967,7 @@
     "itemLevel": 5
   },
   {
+    "active": true,
     "detailsId": "nocturne-runemastered-wooden-buckler",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3599,6 +3987,7 @@
     "itemLevel": 5
   },
   {
+    "active": true,
     "detailsId": "northpaw-runemastered-suede-bracers",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3618,6 +4007,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "oaksworn-runemastered-sigil-crest-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3637,6 +4027,7 @@
     "itemLevel": 7
   },
   {
+    "active": true,
     "detailsId": "oberns-bastion-runemastered-stacked-sabatons",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3656,6 +4047,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "painters-servant-runemastered-torn-gloves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3685,6 +4077,7 @@
     "itemLevel": 26
   },
   {
+    "active": true,
     "detailsId": "pariahs-embrace-runemastered-cloaked-mail",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3694,6 +4087,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "perfidy-knight-armour",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3722,6 +4116,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "plaguefinger-runemastered-gauze-wraps",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3751,6 +4146,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "powertread-runemastered-hunting-shoes",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3769,6 +4165,17 @@
     "itemLevel": 52
   },
   {
+    "active": true,
+    "detailsId": "pragmatism-maji-platemail",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Pragmatism",
+    "baseType": "Maji Platemail",
+    "corrupted": false,
+    "itemLevel": 65
+  },
+  {
+    "active": true,
     "detailsId": "pragmatism-runemastered-explorer-armour",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3788,6 +4195,7 @@
     "itemLevel": 28
   },
   {
+    "active": true,
     "detailsId": "prayers-for-rain-runemastered-keth-raiment",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3807,6 +4215,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "prism-guardian-runemastered-intricate-crest-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3835,6 +4244,7 @@
     "itemLevel": 36
   },
   {
+    "active": true,
     "detailsId": "queen-of-the-forest-runemastered-smuggler-coat",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3873,6 +4283,16 @@
     "itemLevel": 38
   },
   {
+    "active": true,
+    "detailsId": "radiant-grief-runemastered-lace-hood",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Radiant Grief",
+    "baseType": "Runemastered Lace Hood",
+    "corrupted": false,
+    "itemLevel": 38
+  },
+  {
     "detailsId": "rathpith-globe-runemastered-plumed-focus",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3882,6 +4302,7 @@
     "itemLevel": 75
   },
   {
+    "active": true,
     "detailsId": "rathpith-globe-sacred-focus",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3911,6 +4332,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "redblade-banner-runemastered-heraldric-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3930,6 +4352,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "redflare-conduit-runemastered-anchorite-garb",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3939,6 +4362,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "reverie-runemastered-shaman-mantle",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3968,6 +4392,7 @@
     "itemLevel": 36
   },
   {
+    "active": true,
     "detailsId": "rise-of-the-phoenix-runemastered-omen-crest-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -3987,6 +4412,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "rondel-de-ezo-runemastered-plated-buckler",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4026,6 +4452,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "saffells-frame-runemastered-emblem-crest-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4035,6 +4462,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "sands-of-silk-runemastered-shrouded-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4054,11 +4482,22 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "sandstorm-visage-chain-tiara",
     "type": "UniqueArmours",
     "url": "unique-armours",
     "name": "Sandstorm Visage",
     "baseType": "Chain Tiara",
+    "corrupted": false,
+    "itemLevel": 52
+  },
+  {
+    "active": true,
+    "detailsId": "sandstorm-visage-runemastered-chain-tiara",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Sandstorm Visage",
+    "baseType": "Runemastered Chain Tiara",
     "corrupted": false,
     "itemLevel": 52
   },
@@ -4073,6 +4512,7 @@
     "itemLevel": 50
   },
   {
+    "active": true,
     "detailsId": "scolds-bridle-runemastered-jade-tiara",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4102,6 +4542,16 @@
   },
   {
     "active": true,
+    "detailsId": "seven-league-step-featherweight-boots",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Seven-League Step",
+    "baseType": "Featherweight Boots",
+    "corrupted": false,
+    "itemLevel": 0
+  },
+  {
+    "active": true,
     "detailsId": "shackles-of-the-wretched-aged-cuffs",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4111,6 +4561,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "shackles-of-the-wretched-runemastered-aged-cuffs",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4130,6 +4581,7 @@
     "itemLevel": 84
   },
   {
+    "active": true,
     "detailsId": "shankgonne-runemastered-covered-sabatons",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4187,6 +4639,7 @@
     "itemLevel": 75
   },
   {
+    "active": true,
     "detailsId": "silverthorne-runemastered-spiked-buckler",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4206,6 +4659,7 @@
     "itemLevel": 26
   },
   {
+    "active": true,
     "detailsId": "sine-aequo-grand-manchettes",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4215,6 +4669,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "sine-aequo-runemastered-grand-manchettes",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4224,6 +4679,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "skin-of-the-loyal-garment",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4242,6 +4698,7 @@
     "itemLevel": 30
   },
   {
+    "active": true,
     "detailsId": "snakebite-runemastered-spined-bracers",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4261,6 +4718,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "solus-ipse-grand-visage",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4270,6 +4728,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "solus-ipse-runemastered-grand-visage",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4279,6 +4738,17 @@
     "itemLevel": 65
   },
   {
+    "active": true,
+    "detailsId": "sorrowshroud-ascetic-garb",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Sorrowshroud",
+    "baseType": "Ascetic Garb",
+    "corrupted": false,
+    "itemLevel": 51
+  },
+  {
+    "active": true,
     "detailsId": "soul-mantle-runemastered-sacrificial-mantle",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4299,6 +4769,26 @@
   },
   {
     "active": true,
+    "detailsId": "spinehail-penetrating-quiver",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Spinehail",
+    "baseType": "Penetrating Quiver",
+    "corrupted": false,
+    "itemLevel": 55
+  },
+  {
+    "active": true,
+    "detailsId": "stalwart-ode-laminate-buckler",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Stalwart Ode",
+    "baseType": "Laminate Buckler",
+    "corrupted": false,
+    "itemLevel": 45
+  },
+  {
+    "active": true,
     "detailsId": "starkonjas-head-leatherbound-hood",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4308,6 +4798,7 @@
     "itemLevel": 50
   },
   {
+    "active": true,
     "detailsId": "starkonjas-head-runemastered-leatherbound-hood",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4327,6 +4818,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "sunsplinter-runemastered-array-buckler",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4346,6 +4838,7 @@
     "itemLevel": 72
   },
   {
+    "active": true,
     "detailsId": "svalinn-runemastered-crucible-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4365,6 +4858,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "tabula-rasa-runeforged-garment",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4374,6 +4868,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "temporalis-runemastered-silk-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4383,6 +4878,7 @@
     "itemLevel": 64
   },
   {
+    "active": true,
     "detailsId": "temporalis-silk-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4411,6 +4907,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "the-auspex-exquisite-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4420,6 +4917,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "the-auspex-runemastered-exquisite-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4439,6 +4937,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "the-barrow-dweller-runemastered-rogue-armour",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4459,6 +4958,16 @@
   },
   {
     "active": true,
+    "detailsId": "the-biting-gale-runemastered-full-plate",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Biting Gale",
+    "baseType": "Runemastered Full Plate",
+    "corrupted": false,
+    "itemLevel": 45
+  },
+  {
+    "active": true,
     "detailsId": "the-black-doubt-hexers-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4468,6 +4977,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "the-black-doubt-runemastered-hexers-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4506,6 +5016,7 @@
     "itemLevel": 58
   },
   {
+    "active": true,
     "detailsId": "the-brass-dome-runeforged-champion-cuirass",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4525,6 +5036,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "the-bringer-of-rain-runemastered-decorated-helm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4532,6 +5044,16 @@
     "baseType": "Runemastered Decorated Helm",
     "corrupted": false,
     "itemLevel": 65
+  },
+  {
+    "active": true,
+    "detailsId": "the-celestial-brace-destroyer-mitts",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Celestial Brace",
+    "baseType": "Destroyer Mitts",
+    "corrupted": false,
+    "itemLevel": 61
   },
   {
     "active": true,
@@ -4544,6 +5066,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "the-coming-calamity-runemastered-heroic-armour",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4563,6 +5086,7 @@
     "itemLevel": 84
   },
   {
+    "active": true,
     "detailsId": "the-covenant-runemastered-altar-robe",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4590,6 +5114,7 @@
     "itemLevel": 28
   },
   {
+    "active": true,
     "detailsId": "the-devouring-diadem-runemastered-wicker-tiara",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4619,6 +5144,7 @@
     "itemLevel": 26
   },
   {
+    "active": true,
     "detailsId": "the-eternal-spark-runemastered-crystal-focus",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4626,6 +5152,26 @@
     "baseType": "Runemastered Crystal Focus",
     "corrupted": false,
     "itemLevel": 40
+  },
+  {
+    "active": true,
+    "detailsId": "the-fallen-formation-lamellar-mail",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Fallen Formation",
+    "baseType": "Lamellar Mail",
+    "corrupted": false,
+    "itemLevel": 54
+  },
+  {
+    "active": true,
+    "detailsId": "the-hallowed-monarch-lavish-crown",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Hallowed Monarch",
+    "baseType": "Lavish Crown",
+    "corrupted": false,
+    "itemLevel": 54
   },
   {
     "active": true,
@@ -4638,6 +5184,7 @@
     "itemLevel": 5
   },
   {
+    "active": true,
     "detailsId": "the-hollow-mask-runemastered-hewn-mask",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4645,6 +5192,16 @@
     "baseType": "Runemastered Hewn Mask",
     "corrupted": false,
     "itemLevel": 78
+  },
+  {
+    "active": true,
+    "detailsId": "the-honoured-dead-closed-helm",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Honoured Dead",
+    "baseType": "Closed Helm",
+    "corrupted": false,
+    "itemLevel": 45
   },
   {
     "active": true,
@@ -4657,6 +5214,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "the-infinite-pursuit-runemastered-bronze-greaves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4676,6 +5234,7 @@
     "itemLevel": 6
   },
   {
+    "active": true,
     "detailsId": "the-knight-errant-runemastered-mail-sabatons",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4695,6 +5254,17 @@
     "itemLevel": 16
   },
   {
+    "active": true,
+    "detailsId": "the-leviathan-chieftain-cuirass",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Leviathan",
+    "baseType": "Chieftain Cuirass",
+    "corrupted": false,
+    "itemLevel": 50
+  },
+  {
+    "active": true,
     "detailsId": "the-masters-reach-tethering-bands",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4714,6 +5284,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "the-mutable-star-runemastered-cleric-vestments",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4733,6 +5304,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "the-prisoners-manacles-runemastered-verisium-cuffs",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4742,6 +5314,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "the-rat-cage-runemastered-scouts-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4771,6 +5344,7 @@
     "itemLevel": 26
   },
   {
+    "active": true,
     "detailsId": "the-smiling-knight-runemastered-cowled-helm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4790,6 +5364,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "the-sunken-vessel-runemastered-knight-armour",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4799,6 +5374,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "the-surrender-runemastered-vaal-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4808,6 +5384,7 @@
     "itemLevel": 75
   },
   {
+    "active": true,
     "detailsId": "the-surrender-vaal-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4815,6 +5392,16 @@
     "baseType": "Vaal Tower Shield",
     "corrupted": false,
     "itemLevel": 75
+  },
+  {
+    "active": true,
+    "detailsId": "the-thaumic-draw-volant-quiver",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Thaumic Draw",
+    "baseType": "Volant Quiver",
+    "corrupted": false,
+    "itemLevel": 60
   },
   {
     "detailsId": "the-three-dragons-runemastered-solid-mask",
@@ -4846,6 +5433,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "the-unleashed-runemastered-revered-vestments",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4855,6 +5443,7 @@
     "itemLevel": 70
   },
   {
+    "active": true,
     "detailsId": "the-vertex-runemastered-tribal-mask",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4874,6 +5463,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "the-vile-knight-runemastered-shielded-helm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4893,6 +5483,17 @@
     "itemLevel": 33
   },
   {
+    "active": true,
+    "detailsId": "the-wanderer-leather-vest",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "The Wanderer",
+    "baseType": "Leather Vest",
+    "corrupted": false,
+    "itemLevel": 0
+  },
+  {
+    "active": true,
     "detailsId": "threaded-light-runemastered-woven-focus",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4912,6 +5513,7 @@
     "itemLevel": 6
   },
   {
+    "active": true,
     "detailsId": "thrillsteel-runemastered-spired-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4951,6 +5553,26 @@
   },
   {
     "active": true,
+    "detailsId": "thunderstep-runemastered-studded-boots",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Thunderstep",
+    "baseType": "Runemastered Studded Boots",
+    "corrupted": false,
+    "itemLevel": 48
+  },
+  {
+    "active": true,
+    "detailsId": "thunderstep-studded-boots",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Thunderstep",
+    "baseType": "Studded Boots",
+    "corrupted": false,
+    "itemLevel": 28
+  },
+  {
+    "active": true,
     "detailsId": "titanrot-cataphract-maraketh-cuirass",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4970,6 +5592,17 @@
     "itemLevel": 38
   },
   {
+    "active": true,
+    "detailsId": "torchoak-step-reefsteel-greaves",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Torchoak Step",
+    "baseType": "Reefsteel Greaves",
+    "corrupted": false,
+    "itemLevel": 45
+  },
+  {
+    "active": true,
     "detailsId": "trampletoe-runemastered-trimmed-greaves",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -4999,6 +5632,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "treefingers-runemastered-riveted-mitts",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5018,6 +5652,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "valakos-vice-runemastered-plate-gauntlets",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5046,6 +5681,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "vestige-of-darkness-runemastered-tenebrous-crown",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5055,6 +5691,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "vestige-of-darkness-tenebrous-crown",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5102,6 +5739,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "visage-of-ayah-runemastered-beaded-circlet",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5121,6 +5759,7 @@
     "itemLevel": 59
   },
   {
+    "active": true,
     "detailsId": "volls-protector-runemastered-ironclad-vestments",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5128,6 +5767,16 @@
     "baseType": "Runemastered Ironclad Vestments",
     "corrupted": false,
     "itemLevel": 55
+  },
+  {
+    "active": true,
+    "detailsId": "vow-of-naoma-runemastered-wayfarer-jacket",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Vow of Naoma",
+    "baseType": "Runemastered Wayfarer Jacket",
+    "corrupted": false,
+    "itemLevel": 40
   },
   {
     "active": true,
@@ -5140,6 +5789,7 @@
     "itemLevel": 28
   },
   {
+    "active": true,
     "detailsId": "wake-of-destruction-runemastered-secured-leggings",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5178,6 +5828,7 @@
     "itemLevel": 27
   },
   {
+    "active": true,
     "detailsId": "wanderlust-runemastered-wrapped-sandals",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5187,6 +5838,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "wanderlust-wrapped-sandals",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5196,6 +5848,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "waveshaper-runemastered-tideseer-mantle",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5225,6 +5878,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "widows-reign-runemastered-knight-armour",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5244,6 +5898,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "window-to-paradise-runemastered-barricade-tower-shield",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5263,6 +5918,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "windscream-runemastered-feathered-sandals",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5272,6 +5928,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "wings-of-caelyn-runemastered-rusted-greathelm",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5291,6 +5948,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "wondertrap-runemastered-silk-slippers",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5329,6 +5987,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "yriels-fostering-runemastered-strider-vest",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5348,6 +6007,16 @@
     "itemLevel": 52
   },
   {
+    "active": true,
+    "detailsId": "zerphis-serape-reckoner-jacket",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Zerphi\u0027s Serape",
+    "baseType": "Reckoner Jacket",
+    "corrupted": false,
+    "itemLevel": 61
+  },
+  {
     "detailsId": "zerphis-serape-runemastered-scalpers-jacket",
     "type": "UniqueArmours",
     "url": "unique-armours",
@@ -5355,6 +6024,16 @@
     "baseType": "Runemastered Scalper\u0027s Jacket",
     "corrupted": false,
     "itemLevel": 55
+  },
+  {
+    "active": true,
+    "detailsId": "zerphis-serape-runemastered-torment-jacket",
+    "type": "UniqueArmours",
+    "url": "unique-armours",
+    "name": "Zerphi\u0027s Serape",
+    "baseType": "Runemastered Torment Jacket",
+    "corrupted": false,
+    "itemLevel": 65
   },
   {
     "detailsId": "zerphis-serape-scalpers-jacket",
@@ -5497,6 +6176,16 @@
   },
   {
     "active": true,
+    "detailsId": "cradle-of-blood-anemic-flask",
+    "type": "UniqueFlasks",
+    "url": "unique-flasks",
+    "name": "Cradle of Blood",
+    "baseType": "Anemic Flask",
+    "corrupted": false,
+    "itemLevel": 60
+  },
+  {
+    "active": true,
     "detailsId": "laviangas-spirits-gargantuan-mana-flask",
     "type": "UniqueFlasks",
     "url": "unique-flasks",
@@ -5506,6 +6195,7 @@
     "itemLevel": 49
   },
   {
+    "active": true,
     "detailsId": "melting-maelstrom-ultimate-mana-flask",
     "type": "UniqueFlasks",
     "url": "unique-flasks",
@@ -5515,6 +6205,7 @@
     "itemLevel": 60
   },
   {
+    "active": true,
     "detailsId": "olroths-resolve-ultimate-life-flask",
     "type": "UniqueFlasks",
     "url": "unique-flasks",
@@ -5524,6 +6215,7 @@
     "itemLevel": 60
   },
   {
+    "active": true,
     "detailsId": "opportunity-ultimate-life-flask",
     "type": "UniqueFlasks",
     "url": "unique-flasks",
@@ -5543,6 +6235,7 @@
     "itemLevel": 50
   },
   {
+    "active": true,
     "detailsId": "against-the-darkness-time-lost-diamond",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5552,6 +6245,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "controlled-metamorphosis-diamond",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5561,6 +6255,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "flesh-crucible-diamond",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5570,6 +6265,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "from-nothing-diamond",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5579,6 +6275,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "grand-spectrum-emerald",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5588,6 +6285,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "grand-spectrum-ruby",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5597,6 +6295,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "grand-spectrum-sapphire",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5616,6 +6315,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "heroic-tragedy-timeless-jewel",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5625,12 +6325,23 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "megalomaniac-diamond",
     "type": "UniqueJewels",
     "url": "unique-jewels",
     "name": "Megalomaniac",
     "baseType": "Diamond",
     "corrupted": true,
+    "itemLevel": 0
+  },
+  {
+    "active": true,
+    "detailsId": "pale-sovereigns-demand-diamond",
+    "type": "UniqueJewels",
+    "url": "unique-jewels",
+    "name": "Pale Sovereign\u0027s Demand",
+    "baseType": "Diamond",
+    "corrupted": false,
     "itemLevel": 0
   },
   {
@@ -5644,6 +6355,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "the-adorned-diamond",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5653,6 +6365,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "undying-hate-timeless-jewel",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5662,6 +6375,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "voices-sapphire",
     "type": "UniqueJewels",
     "url": "unique-jewels",
@@ -5701,6 +6415,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "the-last-flame-incense-relic",
     "type": "UniqueSanctumRelics",
     "url": "unique-relics",
@@ -5810,6 +6525,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "adonias-ego-siphoning-wand",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5817,6 +6533,16 @@
     "baseType": "Siphoning Wand",
     "corrupted": false,
     "itemLevel": 78
+  },
+  {
+    "active": true,
+    "detailsId": "agnar-runemastered-vampiric-longsword",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Agnar",
+    "baseType": "Runemastered Vampiric Longsword",
+    "corrupted": false,
+    "itemLevel": 65
   },
   {
     "active": true,
@@ -5830,6 +6556,16 @@
   },
   {
     "active": true,
+    "detailsId": "akos-answer-barrier-quarterstaff",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Ako\u0027s Answer",
+    "baseType": "Barrier Quarterstaff",
+    "corrupted": false,
+    "itemLevel": 37
+  },
+  {
+    "active": true,
     "detailsId": "amor-mandragora-changeling-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5839,6 +6575,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "amor-mandragora-runeforged-changeling-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5848,6 +6585,27 @@
     "itemLevel": 38
   },
   {
+    "active": true,
+    "detailsId": "ancestral-arbalest-piercing-crossbow",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Ancestral Arbalest",
+    "baseType": "Piercing Crossbow",
+    "corrupted": false,
+    "itemLevel": 50
+  },
+  {
+    "active": true,
+    "detailsId": "ashcaller-searing-wand",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Ashcaller",
+    "baseType": "Searing Wand",
+    "corrupted": false,
+    "itemLevel": 45
+  },
+  {
+    "active": true,
     "detailsId": "atziris-contempt-pronged-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5857,6 +6615,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "atziris-rule-reflecting-staff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5864,6 +6623,26 @@
     "baseType": "Reflecting Staff",
     "corrupted": false,
     "itemLevel": 78
+  },
+  {
+    "active": true,
+    "detailsId": "belmunds-bane-winged-dagger",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Belmund\u0027s Bane",
+    "baseType": "Winged Dagger",
+    "corrupted": false,
+    "itemLevel": 61
+  },
+  {
+    "active": true,
+    "detailsId": "benevolence-commander-sword",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Benevolence",
+    "baseType": "Commander Sword",
+    "corrupted": false,
+    "itemLevel": 54
   },
   {
     "active": true,
@@ -5876,6 +6655,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "brain-rattler-runeforged-studded-greatclub",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5885,6 +6665,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "brain-rattler-runemastered-studded-greatclub",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5914,6 +6695,7 @@
     "itemLevel": 46
   },
   {
+    "active": true,
     "detailsId": "brutus-lead-sprinkler-runeforged-morning-star",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5923,6 +6705,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "brynhands-mark-runeforged-wooden-club",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5932,6 +6715,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "brynhands-mark-runemastered-wooden-club",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5961,6 +6745,7 @@
     "itemLevel": 10
   },
   {
+    "active": true,
     "detailsId": "chainsting-runeforged-hunting-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -5990,6 +6775,16 @@
     "itemLevel": 55
   },
   {
+    "active": true,
+    "detailsId": "collapsing-horizon-aeonic-quarterstaff",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Collapsing Horizon",
+    "baseType": "Aeonic Quarterstaff",
+    "corrupted": false,
+    "itemLevel": 61
+  },
+  {
     "detailsId": "collapsing-horizon-wyrm-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6009,6 +6804,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "daevatas-wind-runeforged-war-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6048,6 +6844,7 @@
     "itemLevel": 28
   },
   {
+    "active": true,
     "detailsId": "deaths-harp-runeforged-dualstring-bow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6067,6 +6864,7 @@
     "itemLevel": 22
   },
   {
+    "active": true,
     "detailsId": "doomfletch-runeforged-composite-bow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6106,6 +6904,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "duality-runemastered-warding-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6115,6 +6914,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "duality-warding-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6204,6 +7004,7 @@
     "itemLevel": 72
   },
   {
+    "active": true,
     "detailsId": "frostbreath-runeforged-slim-mace",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6223,6 +7024,7 @@
     "itemLevel": 10
   },
   {
+    "active": true,
     "detailsId": "fury-of-the-king-ashbark-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6283,6 +7085,16 @@
   },
   {
     "active": true,
+    "detailsId": "hand-of-weeping-black-rattling-sceptre",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Hand of Weeping Black",
+    "baseType": "Rattling Sceptre",
+    "corrupted": false,
+    "itemLevel": 26
+  },
+  {
+    "active": true,
     "detailsId": "hiltless-arced-blade",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6290,6 +7102,16 @@
     "baseType": "Arced Blade",
     "corrupted": false,
     "itemLevel": 27
+  },
+  {
+    "active": true,
+    "detailsId": "hiltless-runeforged-arced-blade",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Hiltless",
+    "baseType": "Runeforged Arced Blade",
+    "corrupted": false,
+    "itemLevel": 48
   },
   {
     "active": true,
@@ -6302,6 +7124,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "hoghunt-runeforged-felled-greatclub",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6331,6 +7154,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "hrimnors-hymn-runeforged-oak-greathammer",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6340,6 +7164,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "hrimnors-hymn-runemastered-oak-greathammer",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6359,6 +7184,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "hyssegs-claw-runeforged-familial-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6368,6 +7194,7 @@
     "itemLevel": 64
   },
   {
+    "active": true,
     "detailsId": "hyssegs-claw-runemastered-familial-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6377,6 +7204,7 @@
     "itemLevel": 64
   },
   {
+    "active": true,
     "detailsId": "ironbound-runeforged-warden-bow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6406,6 +7234,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "liminal-coil-twisted-wand",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6421,6 +7250,16 @@
     "url": "unique-weapons",
     "name": "Lioneye\u0027s Glare",
     "baseType": "Heavy Bow",
+    "corrupted": false,
+    "itemLevel": 65
+  },
+  {
+    "active": true,
+    "detailsId": "makoto-cursed-blade",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Makoto",
+    "baseType": "Cursed Blade",
     "corrupted": false,
     "itemLevel": 65
   },
@@ -6445,6 +7284,7 @@
     "itemLevel": 20
   },
   {
+    "active": true,
     "detailsId": "matsya-runeforged-crescent-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6464,6 +7304,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "mist-whisper-runeforged-makeshift-crossbow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6473,6 +7314,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "mjolner-runemastered-torment-club",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6482,6 +7324,7 @@
     "itemLevel": 84
   },
   {
+    "active": true,
     "detailsId": "mjolner-torment-club",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6521,6 +7364,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "olrovasara-runemastered-torment-club",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6530,6 +7374,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "olrovasara-torment-club",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6539,6 +7384,27 @@
     "itemLevel": 65
   },
   {
+    "active": true,
+    "detailsId": "oros-sacrifice-twilight-longsword",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Oro\u0027s Sacrifice",
+    "baseType": "Twilight Longsword",
+    "corrupted": false,
+    "itemLevel": 54
+  },
+  {
+    "active": true,
+    "detailsId": "penance-conscripted-instrument",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Penance",
+    "baseType": "Conscripted Instrument",
+    "corrupted": false,
+    "itemLevel": 65
+  },
+  {
+    "active": true,
     "detailsId": "periphery-heartwood-shortbow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6558,6 +7424,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "pillar-of-the-caged-god-runeforged-long-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6567,6 +7434,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "pillar-of-the-caged-god-runemastered-long-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6576,6 +7444,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "quecholli-crumbling-maul",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6585,6 +7454,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "quecholli-runeforged-crumbling-maul",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6594,6 +7464,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "quill-rain-runeforged-shortbow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6613,6 +7484,7 @@
     "itemLevel": 5
   },
   {
+    "active": true,
     "detailsId": "rampart-raptor-runeforged-tense-crossbow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6622,6 +7494,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "rampart-raptor-runemastered-tense-crossbow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6651,6 +7524,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "redemption-trarthan-cannon",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6660,6 +7534,17 @@
     "itemLevel": 65
   },
   {
+    "active": true,
+    "detailsId": "riptide-seaglass-spear",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Riptide",
+    "baseType": "Seaglass Spear",
+    "corrupted": false,
+    "itemLevel": 51
+  },
+  {
+    "active": true,
     "detailsId": "runeseekers-call-runemastered-runic-fork",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6669,6 +7554,7 @@
     "itemLevel": 84
   },
   {
+    "active": true,
     "detailsId": "runeseekers-call-runic-fork",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6678,6 +7564,17 @@
     "itemLevel": 90
   },
   {
+    "active": true,
+    "detailsId": "sable-edge-covetous-blade",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Sable Edge",
+    "baseType": "Covetous Blade",
+    "corrupted": false,
+    "itemLevel": 65
+  },
+  {
+    "active": true,
     "detailsId": "sacred-flame-shrine-sceptre",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6687,6 +7584,7 @@
     "itemLevel": 84
   },
   {
+    "active": true,
     "detailsId": "sadists-mercy-flanged-mace",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6706,6 +7604,7 @@
     "itemLevel": 33
   },
   {
+    "active": true,
     "detailsId": "saithas-spear-runeforged-barbed-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6735,6 +7634,7 @@
     "itemLevel": 49
   },
   {
+    "active": true,
     "detailsId": "sculpted-suffering-runeforged-warpick",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6754,6 +7654,7 @@
     "itemLevel": 22
   },
   {
+    "active": true,
     "detailsId": "seeing-stars-marching-mace",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6763,6 +7664,7 @@
     "itemLevel": 54
   },
   {
+    "active": true,
     "detailsId": "seeing-stars-runeforged-marching-mace",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6772,6 +7674,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "serles-grit-kalguuran-forgehammer",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6781,6 +7684,7 @@
     "itemLevel": 64
   },
   {
+    "active": true,
     "detailsId": "serles-grit-runeforged-kalguuran-forgehammer",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6801,6 +7705,16 @@
   },
   {
     "active": true,
+    "detailsId": "shattered-moon-frigid-wand",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Shattered Moon",
+    "baseType": "Frigid Wand",
+    "corrupted": false,
+    "itemLevel": 45
+  },
+  {
+    "active": true,
     "detailsId": "shiversting-bastard-sword",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6810,6 +7724,17 @@
     "itemLevel": 5
   },
   {
+    "active": true,
+    "detailsId": "shiversting-runeforged-bastard-sword",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Shiversting",
+    "baseType": "Runeforged Bastard Sword",
+    "corrupted": false,
+    "itemLevel": 46
+  },
+  {
+    "active": true,
     "detailsId": "shyaba-runeforged-temple-maul",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6839,6 +7764,7 @@
     "itemLevel": 58
   },
   {
+    "active": true,
     "detailsId": "skysliver-runeforged-winged-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6858,6 +7784,7 @@
     "itemLevel": 16
   },
   {
+    "active": true,
     "detailsId": "slivertongue-runeforged-zealot-bow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6877,6 +7804,7 @@
     "itemLevel": 39
   },
   {
+    "active": true,
     "detailsId": "spire-of-ire-helix-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6896,6 +7824,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "spiteful-floret-runeforged-nettle-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6905,6 +7834,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "spiteful-floret-runemastered-nettle-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6924,6 +7854,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "splinter-of-lorrata-runeforged-hardwood-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6963,6 +7894,7 @@
     "itemLevel": 52
   },
   {
+    "active": true,
     "detailsId": "sylvans-effigy-stoic-sceptre",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -6982,6 +7914,7 @@
     "itemLevel": 26
   },
   {
+    "active": true,
     "detailsId": "tangletongue-runeforged-forked-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7001,6 +7934,7 @@
     "itemLevel": 66
   },
   {
+    "active": true,
     "detailsId": "the-blood-thorn-runeforged-wrapped-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7020,6 +7954,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "the-burden-of-shadows-chiming-staff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7049,6 +7984,7 @@
     "itemLevel": 22
   },
   {
+    "active": true,
     "detailsId": "the-empty-roar-runeforged-cultist-greathammer",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7058,6 +7994,17 @@
     "itemLevel": 40
   },
   {
+    "active": true,
+    "detailsId": "the-flame-of-hope-tribal-bow",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "The Flame of Hope",
+    "baseType": "Tribal Bow",
+    "corrupted": false,
+    "itemLevel": 50
+  },
+  {
+    "active": true,
     "detailsId": "the-flesh-poppet-runeforged-vicious-talisman",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7087,6 +8034,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "the-last-lament-desolate-crossbow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7096,6 +8044,7 @@
     "itemLevel": 78
   },
   {
+    "active": true,
     "detailsId": "the-ordained-grand-spear",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7105,6 +8054,7 @@
     "itemLevel": 84
   },
   {
+    "active": true,
     "detailsId": "the-ravens-flock-perching-staff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7112,6 +8062,16 @@
     "baseType": "Perching Staff",
     "corrupted": false,
     "itemLevel": 84
+  },
+  {
+    "active": true,
+    "detailsId": "the-sands-of-time-chronal-sceptre",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "The Sands of Time",
+    "baseType": "Chronal Sceptre",
+    "corrupted": false,
+    "itemLevel": 58
   },
   {
     "active": true,
@@ -7134,6 +8094,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "the-sentry-runeforged-gothic-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7143,6 +8104,7 @@
     "itemLevel": 38
   },
   {
+    "active": true,
     "detailsId": "the-sentry-runemastered-gothic-quarterstaff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7152,6 +8114,7 @@
     "itemLevel": 55
   },
   {
+    "active": true,
     "detailsId": "the-unborn-lich-ravenous-staff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7161,6 +8124,17 @@
     "itemLevel": 78
   },
   {
+    "active": true,
+    "detailsId": "the-watcher-in-the-dark-rotwood-oar",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "The Watcher in the Dark",
+    "baseType": "Rotwood Oar",
+    "corrupted": false,
+    "itemLevel": 65
+  },
+  {
+    "active": true,
     "detailsId": "the-whispering-ice-permafrost-staff",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7190,6 +8164,7 @@
     "itemLevel": 45
   },
   {
+    "active": true,
     "detailsId": "tidebreaker-runeforged-pointed-maul",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7199,6 +8174,7 @@
     "itemLevel": 65
   },
   {
+    "active": true,
     "detailsId": "trenchtimbre-runeforged-spiked-club",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7228,6 +8204,7 @@
     "itemLevel": 11
   },
   {
+    "active": true,
     "detailsId": "trephina-runeforged-forge-maul",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7237,6 +8214,7 @@
     "itemLevel": 40
   },
   {
+    "active": true,
     "detailsId": "twisted-empyrean-aberrant-sledge",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7246,6 +8224,7 @@
     "itemLevel": 84
   },
   {
+    "active": true,
     "detailsId": "twisted-empyrean-runemastered-aberrant-sledge",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7295,6 +8274,7 @@
     "itemLevel": 39
   },
   {
+    "active": true,
     "detailsId": "voltaxic-rift-fanatic-bow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7314,6 +8294,7 @@
     "itemLevel": 0
   },
   {
+    "active": true,
     "detailsId": "widowhail-runeforged-crude-bow",
     "type": "UniqueWeapons",
     "url": "unique-weapons",
@@ -7321,6 +8302,16 @@
     "baseType": "Runeforged Crude Bow",
     "corrupted": false,
     "itemLevel": 55
+  },
+  {
+    "active": true,
+    "detailsId": "windripper-greatbow",
+    "type": "UniqueWeapons",
+    "url": "unique-weapons",
+    "name": "Windripper",
+    "baseType": "Greatbow",
+    "corrupted": false,
+    "itemLevel": 58
   },
   {
     "active": true,

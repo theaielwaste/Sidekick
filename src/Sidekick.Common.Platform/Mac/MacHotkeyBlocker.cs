@@ -10,16 +10,5 @@ namespace Sidekick.Common.Platform.Mac;
 public class MacHotkeyBlocker : IHotkeyBlocker
 {
     /// <inheritdoc/>
-    public Task Initialize() => Task.CompletedTask;
-
-    /// <inheritdoc/>
-    public bool Suspend(IReadOnlyCollection<string> keyStrokes) => false;
-
-    /// <inheritdoc/>
-    public void Resume()
-    {
-    }
-
-    /// <inheritdoc/>
     public IReadOnlyCollection<string> RemoveHeldModifiers(IReadOnlyCollection<string> keyStrokes) => keyStrokes;
 }

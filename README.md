@@ -8,14 +8,14 @@ This is an unofficial Apple Silicon port of [Sidekick](https://github.com/Sideki
 
 The Mac port is on `main`. You can build it locally using the instructions below. If a successful GitHub Actions build is available, you can also download it.
 
-1. Open [GitHub Actions](https://github.com/theaielwaste/Sidekick/actions/workflows/macos.yml) and select a successful run on `macos`.
+1. Open [GitHub Actions](https://github.com/theaielwaste/Sidekick/actions/workflows/macos.yml) and select a successful run for your branch or pull request.
 2. Download the **Sidekick-macOS-arm64** artifact. Extract the archive and the ZIP inside it, then move Sidekick.app into Applications.
 3. Launch Sidekick and choose your language and league. The preview uses an ad hoc signature and has no Apple notarization. macOS may block a downloaded copy.
 4. Try the game in windowed mode first. Global shortcuts may require Accessibility or Input Monitoring permission. Game focus, shortcuts, clipboard actions and fullscreen overlay behavior still need in-game testing.
 
 To build locally on Apple Silicon, install the .NET 10 SDK, Xcode Command Line Tools and the Node.js version in `.node-version`. Run `bash scripts/mac-app.sh` from the repository root with a fresh output directory. The optional first argument is the output .app path. Run `dotnet test tests/Sidekick.Common.Platform.Tests` for platform tests.
 
-The native focus helper checks the frontmost app's name. Compatibility layers may report a different name. Set `SIDEKICK_CLIENT_LOG` to a full Client.txt path when launching from the terminal if automatic log discovery misses your installation.
+The native focus helper checks the frontmost app's name. Compatibility layers may report a different name. Sidekick checks the native PoE 2 log at `~/Library/Application Support/Path of Exile 2/Cache/Logs/Client.txt` and the standalone and Steam log folders for both games. If there are multiple logs, it uses the most recently updated one. To override detection, set `SIDEKICK_CLIENT_LOG` to an existing `Client.txt` file when launching from Terminal.
 
 ---
 
@@ -54,6 +54,8 @@ Game focus and hotkey behavior still depends on the active desktop session's X11
 ### KDE Plasma on Wayland
 
 The first time you price check, KDE asks whether Sidekick can control input devices ("Remote Control"). Sidekick needs this to copy the item from the game, so click **Allow** (check "Always allow" to not be asked again). If you clicked **Deny** or closed the prompt, restart Sidekick to be asked again.
+
+If you start the game with `PROTON_ENABLE_WAYLAND=1` (normally needed for HDR), Ctrl + wheel over the inventory may not change stash tabs. KDE doesn't pass the mouse wheel to Sidekick in that mode, so Sidekick has to read it from the mouse itself (in `/dev/input`), which most distributions don't allow by default. If it doesn't work for you, start the game without `PROTON_ENABLE_WAYLAND=1`, or use Ctrl + wheel over the stash, where the game changes the tabs itself.
 
 ## Development
 We accept most PR and ideas. If you want a feature included, create an issue and we will discuss it. We are also available on [Discord](https://discord.gg/R9HyCpV).
